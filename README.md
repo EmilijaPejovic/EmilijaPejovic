@@ -37,7 +37,6 @@
 ## 📫 Connect with me
 - LinkedIn: [linkedin.com/in/emilija-pejovic](https://www.linkedin.com/in/emilija-pejovic/)
 - Email: [emilijapejovic2000@gmail.com](mailto:emilijapejovic2000@gmail.com)
-- Portfolio: [emilijapejovic.github.io](https://emilijapejovic.github.io/Emilija-Pejovic-Portfolio/)
 
 ---
 
