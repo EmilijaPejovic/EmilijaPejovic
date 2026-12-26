@@ -1,6 +1,7 @@
 # Hi there 👋, I'm Ema
 
-- 💻 Software Engineering Master's Student
+- 💻Software Developer
+- 📚 Software Engineering Master's Student
 - 🎓 BSc in Computer Science
 - 🚀 Building real-world applications and improving skills
 
